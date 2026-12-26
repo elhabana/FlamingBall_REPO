@@ -164,6 +164,15 @@ MonoBehaviour:
   isGrounded: 0
   respawnPoint: {fileID: 0}
   falllimit: -10
+  timeLeft: 3
+  mushroomProtect: 0
+  lives: 0
+  LivesImage: {fileID: 0}
+  LivesImage_1: {fileID: 0}
+  LivesImage_2: {fileID: 0}
+  soundMushroom: {fileID: 0}
+  levelMusic: {fileID: 0}
+  shieldBreak: {fileID: 0}
 --- !u!114 &976765652732697584
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -207,7 +216,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   points: 0
-  winpoints: 0
+  pointsText: {fileID: 0}
+  rb1: {fileID: 0}
+  rb2: {fileID: 0}
+  rb3: {fileID: 0}
+  mission1: {fileID: 0}
+  mission2: {fileID: 0}
+  mission3: {fileID: 0}
+  mission4: {fileID: 0}
+  lavaWall1: {fileID: 0}
+  lavaWall2: {fileID: 0}
+  lavaWall3: {fileID: 0}
   playerCont: {fileID: -1861580948547408060}
 --- !u!82 &5292390230030057732
 AudioSource:
