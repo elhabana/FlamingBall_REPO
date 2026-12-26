@@ -7,6 +7,15 @@ TagManager:
   - Ground
   - Obstacle
   - PickUp
+  - PlusOne
+  - Wall
+  - Mushroom
+  - Trigger
+  - Trigger2
+  - Trigger3
+  - Trigger4
+  - WinMushroom
+  - Trigger5
   layers:
   - Default
   - TransparentFX
